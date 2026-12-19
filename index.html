@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Task Manager</h1>
+            <p>Organize your work and get things done.</p>
+        </header>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3 id="totalTasks">0</h3>
+                <p>Total Tasks</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="completedTasks">0</h3>
+                <p>Completed</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="pendingTasks">0</h3>
+                <p>Pending</p>
+            </div>
+        </div>
+
+        <form id="taskForm">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task..."
+                required
+                maxlength="120"
+            >
+            <button type="submit" id="submitBtn">Add Task</button>
+        </form>
+
+        <h2>My Tasks</h2>
+
+        <div id="taskList"></div>
+
+        <p id="emptyMessage">No tasks yet. Add your first task!</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
